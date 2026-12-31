@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JARVIS FAMILY LEGACY PLAN — Ubuntu · Agbajowo · Stop Being Broke Separately</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #0a0705;
+      color: #f5efe6;
+      overflow-x: hidden;
+    }
+    .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .parchment-grid {
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(217, 119, 6, 0.14), transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(180, 83, 9, 0.14), transparent 45%),
+        linear-gradient(to right, rgba(245, 239, 230, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(245, 239, 230, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 42px 42px, 42px 42px;
+    }
+    .glass-gold {
+      background: rgba(20, 14, 10, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(217, 119, 6, 0.35);
+    }
+    .glow-gold {
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.25), 0 16px 40px -12px rgba(217, 119, 6, 0.35);
+    }
+    .board-paper {
+      background: #e7d7bc;
+      color: #2b1d0e;
+      border: 2px solid #8c6b3f;
+      box-shadow: inset 0 0 40px rgba(92, 64, 30, 0.18);
+    }
+    .board-box {
+      border: 1.5px solid #5c401e;
+      background: rgba(255, 248, 235, 0.55);
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #120c08; }
+    ::-webkit-scrollbar-thumb { background: #5c401e; border-radius: 999px; }
+    input, select, textarea { color-scheme: dark; }
+  </style>
+</head>
+<body class="parchment-grid min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-30 glass-gold border-b border-amber-700/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 via-orange-500 to-emerald-500 flex items-center justify-center text-slate-950 font-black text-lg shadow-lg shadow-amber-500/25">J</div>
+        <div>
+          <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white serif">
+            JARVIS <span class="text-amber-400">FAMILY LEGACY PLAN</span>
+          </h1>
+          <p class="text-[11px] text-amber-200/70">
+            Ubuntu · Agbajowo · Stop Being Broke Separately — Build Together
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 flex-wrap text-[11px]">
+        <span class="px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/35 font-bold">
+          🌍 I am because we are
+        </span>
+        <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/35 font-bold">
+          🤝 Collective Uplift
+        </span>
+        <a href="https://deslandes1.github.io/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/35 font-bold hover:bg-cyan-500/25">
+          🌐 deslandes1.github.io
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV TABS -->
+  <nav class="glass-gold border-b border-amber-700/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap gap-1 py-2" id="tabs">
+      <button data-tab="board" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-amber-400 text-slate-950">📋 Family Legacy Board</button>
+      <button data-tab="pool" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-amber-100/80 hover:bg-white/5">💰 Monthly Pool ($200 × 10)</button>
+      <button data-tab="members" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-amber-100/80 hover:bg-white/5">👥 Members & Capabilities</button>
+      <button data-tab="pathway" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-amber-100/80 hover:bg-white/5">🌱 Legacy Pathway</button>
+      <button data-tab="receipts" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-amber-100/80 hover:bg-white/5">🧾 Contribution Receipts</button>
+      <button data-tab="principles" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-amber-100/80 hover:bg-white/5">📜 Ubuntu & Agbajowo</button>
+    </div>
+  </nav>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+
+    <!-- TAB 1: FAMILY LEGACY BOARD -->
+    <section id="tab-board" class="tab-panel space-y-5">
+      <!-- Quote Banner -->
+      <div class="glass-gold glow-gold rounded-2xl p-5 sm:p-6 border border-amber-500/35">
+        <div class="text-[11px] font-extrabold uppercase tracking-widest text-amber-400">Family Legacy Plan · # Family Legacy Board</div>
+        <h2 class="text-xl sm:text-3xl font-black text-white serif mt-1 leading-tight">
+          "Separately, that ain't much. But what happens when the $200s meet?"
+        </h2>
+        <p class="text-xs sm:text-sm text-amber-100/80 mt-2 max-w-3xl leading-relaxed">
+          10 family members × $200 each = <strong class="text-emerald-300">$2,000</strong>. Not from one person — from the family working together. This is not charity. This is not begging. This is not GoFundMe. <strong class="text-amber-300">This is Family Legacy Plan.</strong>
+        </p>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+        <div class="glass-gold rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-200/60">Family Members</div>
+          <div id="kpi-members" class="mono text-2xl sm:text-3xl font-black text-amber-300 mt-1">10</div>
+          <div class="text-[11px] text-emerald-300 mt-0.5">Contributing $200 / month</div>
+        </div>
+        <div class="glass-gold rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-200/60">Monthly Pool</div>
+          <div id="kpi-pool" class="mono text-2xl sm:text-3xl font-black text-emerald-300 mt-1">$2,000</div>
+          <div class="text-[11px] text-amber-200/60 mt-0.5">10 × $200 = $2,000 / month</div>
+        </div>
+        <div class="glass-gold rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-200/60">Active Goal</div>
+          <div id="kpi-goal" class="mono text-2xl sm:text-3xl font-black text-cyan-300 mt-1">$1,800</div>
+          <div id="kpi-goal-label" class="text-[11px] text-white/80 mt-0.5">Protection · Licensed Professional</div>
+        </div>
+        <div class="glass-gold rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-200/60">Legacy Progress</div>
+          <div id="kpi-progress" class="mono text-2xl sm:text-3xl font-black text-white mt-1">0 / 6</div>
+          <div class="text-[11px] text-amber-200/60 mt-0.5">Capabilities unlocked</div>
+        </div>
+      </div>
+
+      <!-- VISUAL BOARD (matching the parchment diagram in the video) -->
+      <div class="glass-gold glow-gold rounded-2xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base sm:text-xl font-black text-amber-300 serif tracking-wide"># FAMILY LEGACY PLAN</h3>
+          <span class="text-[11px] mono text-amber-200/60">ONE FAMILY · ONE PURPOSE · ONE LEGACY</span>
+        </div>
+
+        <div class="board-paper rounded-xl p-4 sm:p-6 overflow-x-auto">
+          <div class="min-w-[760px] grid grid-cols-3 gap-6 items-center">
+
+            <!-- LEFT: MEMBER CAPABILITY CARDS -->
+            <div class="space-y-4">
+              <div class="board-box rounded-lg p-3 flex items-center gap-3" id="board-protection">
+                <div class="w-12 h-12 rounded bg-amber-900/20 border border-amber-900/40 flex items-center justify-center font-black text-xs text-amber-900 shrink-0">1st</div>
+                <div>
+                  <div class="text-xs font-black tracking-wide"># PROTECTION</div>
+                  <div class="text-[10px] font-bold text-amber-900/80"># LICENSED PROFESSIONAL</div>
+                </div>
+              </div>
+
+              <div class="board-box rounded-lg p-3 flex items-center gap-3">
+                <div class="w-12 h-12 rounded bg-amber-900/20 border border-amber-900/40 flex items-center justify-center font-black text-xs text-amber-900 shrink-0">2nd</div>
+                <div>
+                  <div class="text-xs font-black tracking-wide"># BUSINESS</div>
+                  <div class="text-[10px] font-bold text-amber-900/80"># NEXT</div>
+                </div>
+              </div>
+
+              <div class="board-box rounded-lg p-3 flex items-center gap-3">
+                <div class="w-12 h-12 rounded bg-amber-900/20 border border-amber-900/40 flex items-center justify-center font-black text-xs text-amber-900 shrink-0">3rd</div>
+                <div>
+                  <div class="text-xs font-black tracking-wide"># HOMEOWNERSHIP</div>
+                  <div class="text-[10px] font-bold text-amber-900/80"># NEXT</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CENTER: FAMILY PHOTO + TITLE -->
+            <div class="flex flex-col items-center justify-center text-center space-y-3">
+              <div class="w-32 h-32 rounded-full bg-amber-900/25 border-4 border-amber-800 flex flex-col items-center justify-center shadow-inner">
+                <span class="text-3xl font-black text-amber-900">GD</span>
+                <span class="text-[10px] font-bold text-amber-900/80 mt-1">FAMILY</span>
+              </div>
+              <div class="text-[11px] font-black tracking-widest uppercase text-amber-900">
+                BUILD TOGETHER
+              </div>
+              <div class="text-[10px] font-bold text-amber-900/75">
+                "Who is next? Me? You are next."
+              </div>
+            </div>
+
+            <!-- RIGHT: LEGACY STAGES -->
+            <div class="space-y-4">
+              <div class="board-box rounded-lg p-3 text-center">
+                <div class="text-xs font-black"># CREDIT</div>
+              </div>
+              <div class="board-box rounded-lg p-3 text-center">
+                <div class="text-xs font-black">EDUCATION</div>
+                <div class="text-[10px] font-bold text-amber-900/80"># NEXT</div>
+              </div>
+              <div class="board-box rounded-lg p-3 text-center">
+                <div class="text-xs font-black">INVESTING</div>
+                <div class="text-[10px] font-bold text-amber-900/80"># NEXT</div>
+              </div>
+              <div class="board-box rounded-lg p-3 text-center">
+                <div class="text-xs font-black">BUSINESS</div>
+                <div class="text-[10px] font-bold text-amber-900/80"># NEXT</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Formula Strip matching screenshot "10 FAMILY MEMBERS / $200 EACH / 10 x $200 = $2,000 / MONTH" -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+          <div class="bg-amber-950/40 border border-amber-700/40 rounded-xl p-3">
+            <div class="text-[11px] uppercase tracking-wider text-amber-300/70 font-bold">10 Family Members</div>
+            <div class="text-lg font-black text-white serif">1 FAMILY</div>
+          </div>
+          <div class="bg-amber-950/40 border border-amber-700/40 rounded-xl p-3">
+            <div class="text-[11px] uppercase tracking-wider text-amber-300/70 font-bold">$200 Each</div>
+            <div class="text-lg font-black text-emerald-300 mono">10 × $200 = $2,000</div>
+          </div>
+          <div class="bg-amber-950/40 border border-amber-700/40 rounded-xl p-3">
+            <div class="text-[11px] uppercase tracking-wider text-amber-300/70 font-bold">Every Month</div>
+            <div class="text-lg font-black text-amber-300 serif">FAMILY LEGACY PLAN</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- YURUGU vs UBUNTU -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="glass-gold rounded-2xl p-5 border border-rose-500/30">
+          <div class="text-[11px] font-extrabold uppercase tracking-wider text-rose-300">The Yurugu System Taught Us</div>
+          <ul class="text-xs text-amber-100/80 space-y-1.5 mt-2 list-disc list-inside">
+            <li>To be broke separately</li>
+            <li>To struggle alone</li>
+            <li>To be ashamed of our $200</li>
+            <li>To compete with our own blood</li>
+            <li>To think success is leaving family behind</li>
+          </ul>
+        </div>
+        <div class="glass-gold rounded-2xl p-5 border border-emerald-500/35">
+          <div class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-300">Ubuntu & Agbajowo Teach Us</div>
+          <ul class="text-xs text-amber-100/80 space-y-1.5 mt-2 list-disc list-inside">
+            <li>Your $200 is not small when it joins another $200</li>
+            <li>Your knowledge is not yours alone</li>
+            <li>Your win is the family's win</li>
+            <li>I am because we are (Ubuntu)</li>
+            <li>The hand that lifts the community lifts itself (Agbajowo)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: MONTHLY POOL -->
+    <section id="tab-pool" class="tab-panel hidden space-y-4">
+      <div class="glass-gold glow-gold rounded-2xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-black text-amber-300 serif">MONTHLY DEVELOPMENT CONTRIBUTION POOL</h2>
+            <p class="text-[11px] text-amber-100/70">Set the monthly member contribution and number of members. The pool calculates automatically.</p>
+          </div>
+          <span id="pool-status-pill" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/35">Pool Active</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+          <div>
+            <label class="block text-[11px] font-bold text-amber-200/70 mb-1">Monthly Contribution per Member ($)</label>
+            <input id="pool-per-member" type="number" min="1" value="200" class="w-full px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white mono focus:border-amber-400 focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-amber-200/70 mb-1">Number of Family Members</label>
+            <input id="pool-members" type="number" min="1" value="10" class="w-full px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white mono focus:border-amber-400 focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-amber-200/70 mb-1">Target Goal Amount ($)</label>
+            <input id="pool-goal" type="number" min="1" value="1800" class="w-full px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white mono focus:border-amber-400 focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="bg-amber-950/40 border border-amber-700/40 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <div class="text-[11px] uppercase tracking-wider text-amber-300/70 font-bold">Calculated Monthly Pool</div>
+            <div id="pool-calc" class="mono text-3xl font-black text-emerald-300">$2,000</div>
+          </div>
+          <div>
+            <div class="text-[11px] uppercase tracking-wider text-amber-300/70 font-bold">Months to Reach Goal</div>
+            <div id="pool-months" class="mono text-2xl font-black text-cyan-300">1 month</div>
+          </div>
+          <div>
+            <div class="text-[11px] uppercase tracking-wider text-amber-300/70 font-bold">Goal</div>
+            <div id="pool-goal-display" class="mono text-2xl font-black text-amber-300">$1,800</div>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex justify-between text-xs">
+            <span class="text-amber-100/80 font-semibold">Progress to Active Goal</span>
+            <span id="pool-progress-pct" class="mono font-bold text-emerald-300">100%</span>
+          </div>
+          <div class="h-3 bg-white/10 rounded-full overflow-hidden">
+            <div id="pool-progress-bar" class="h-full rounded-full bg-gradient-to-r from-amber-400 via-emerald-400 to-cyan-400" style="width:100%"></div>
+          </div>
+          <p class="text-[11px] text-amber-100/60">"10 family members. $200 each. That is $2,000. Not from one person. From the family working together."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: MEMBERS & CAPABILITIES -->
+    <section id="tab-members" class="tab-panel hidden space-y-4">
+      <div class="glass-gold glow-gold rounded-2xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-black text-amber-300 serif">FAMILY MEMBERS & CAPABILITY BOARD</h2>
+            <p class="text-[11px] text-amber-100/70">Each member contributes $200/month and takes a turn building a capability for the whole family.</p>
+          </div>
+          <button id="btn-load-demo-members" type="button" class="px-3 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 font-bold text-xs">🌱 Load Demo Family (10)</button>
+        </div>
+
+        <form id="member-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+          <input id="mem-name" required placeholder="Member name" class="px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white focus:border-amber-400 focus:outline-none" />
+          <input id="mem-phone" placeholder="Phone / WhatsApp" class="px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white mono focus:border-amber-400 focus:outline-none" />
+          <select id="mem-stage" class="px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white focus:border-amber-400 focus:outline-none">
+            <option value="PROTECTION"># PROTECTION (Licensed Professional)</option>
+            <option value="BUSINESS"># BUSINESS</option>
+            <option value="HOMEOWNERSHIP"># HOMEOWNERSHIP</option>
+            <option value="EDUCATION"># EDUCATION</option>
+            <option value="INVESTING"># INVESTING</option>
+            <option value="CREDIT"># CREDIT</option>
+          </select>
+          <button type="submit" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold">➕ Add Member</button>
+        </form>
+      </div>
+
+      <div class="glass-gold rounded-2xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs">
+            <thead class="bg-amber-950/60 text-amber-200/70 uppercase text-[10px] tracking-wider">
+              <tr>
+                <th class="text-left px-3 py-2">Member</th>
+                <th class="text-left px-3 py-2">Phone</th>
+                <th class="text-left px-3 py-2">Capability Stage</th>
+                <th class="text-left px-3 py-2">Status</th>
+                <th class="text-right px-3 py-2">Monthly ($)</th>
+                <th class="text-left px-3 py-2">Action</th>
+              </tr>
+            </thead>
+            <tbody id="members-table" class="divide-y divide-amber-900/40"></tbody>
+          </table>
+        </div>
+        <div id="members-empty" class="p-6 text-center text-xs text-amber-100/60">No members yet. Add a member above or load the demo family.</div>
+      </div>
+    </section>
+
+    <!-- TAB 4: LEGACY PATHWAY -->
+    <section id="tab-pathway" class="tab-panel hidden space-y-4">
+      <div class="glass-gold glow-gold rounded-2xl p-5 space-y-4">
+        <div>
+          <h2 class="text-base font-black text-amber-300 serif">THE LEGACY PATHWAY — SIX CAPABILITIES</h2>
+          <p class="text-[11px] text-amber-100/70">"One becomes a licensed professional in protection. The next becomes the business. The next becomes homeownership. The next becomes education. The next becomes investing. The next becomes credit. Not one rich man. A rich family. A strong village. A legacy."</p>
+        </div>
+
+        <div id="pathway-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CONTRIBUTION RECEIPTS -->
+    <section id="tab-receipts" class="tab-panel hidden space-y-4">
+      <div class="glass-gold glow-gold rounded-2xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-black text-amber-300 serif">FAMILY CONTRIBUTION RECEIPTS</h2>
+            <p class="text-[11px] text-amber-100/70">Every $200 contribution produces a two-party signed receipt. Both member and family treasurer keep a copy on their phone.</p>
+          </div>
+          <span id="receipt-count-pill" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/35">0 receipts</span>
+        </div>
+
+        <form id="receipt-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+          <input id="rec-member" required placeholder="Member name" class="px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white focus:border-amber-400 focus:outline-none" />
+          <input id="rec-amount" type="number" min="1" value="200" placeholder="Amount ($)" class="px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white mono focus:border-amber-400 focus:outline-none" />
+          <input id="rec-month" placeholder="Month / Cycle (e.g. 2026-01)" class="px-3 py-2 rounded-xl bg-black/40 border border-amber-700/50 text-white mono focus:border-amber-400 focus:outline-none" />
+          <button type="submit" class="px-4 py-2 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold">🧾 Issue Contribution Receipt</button>
+        </form>
+
+        <div id="receipt-preview" class="hidden board-paper rounded-xl p-5 space-y-3 max-w-2xl">
+          <div class="text-center border-b border-amber-900/40 pb-2">
+            <div class="text-lg font-black tracking-widest serif">- FAMILY LEGACY RECEIPT -</div>
+            <div class="text-[11px] font-bold text-amber-900/80">JARVIS FAMILY LEGACY PLAN · UBUNTU · AGBAJOWO</div>
+          </div>
+          <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+            <div>Receipt No: <span id="prev-no" class="mono">FLP-001</span></div>
+            <div>Date: <span id="prev-date" class="mono">—</span></div>
+            <div>Received from: <span id="prev-member">—</span></div>
+            <div>Amount: <span id="prev-amount" class="mono">$200.00</span></div>
+            <div>Cycle: <span id="prev-cycle" class="mono">2026-01</span></div>
+            <div>Purpose: Monthly Family Legacy Contribution</div>
+          </div>
+          <div class="pt-3 border-t border-amber-900/40 flex justify-between text-xs font-bold">
+            <div class="text-center">
+              <div class="serif text-xl text-amber-900">Gesner Deslandes</div>
+              <div>Family Treasurer</div>
+            </div>
+            <div class="text-center">
+              <div class="serif text-xl text-amber-900" id="prev-sig-member">Member</div>
+              <div>Contributing Member</div>
+            </div>
+          </div>
+          <div class="text-center text-[10px] text-amber-900/70 pt-2">
+            "Your $200 is not small when it joins another $200." — Stop being broke separately. Build together.
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-gold rounded-2xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs">
+            <thead class="bg-amber-950/60 text-amber-200/70 uppercase text-[10px] tracking-wider">
+              <tr>
+                <th class="text-left px-3 py-2">Receipt No</th>
+                <th class="text-left px-3 py-2">Member</th>
+                <th class="text-right px-3 py-2">Amount</th>
+                <th class="text-left px-3 py-2">Cycle</th>
+                <th class="text-left px-3 py-2">Date</th>
+                <th class="text-left px-3 py-2">Action</th>
+              </tr>
+            </thead>
+            <tbody id="receipts-table" class="divide-y divide-amber-900/40"></tbody>
+          </table>
+        </div>
+        <div id="receipts-empty" class="p-6 text-center text-xs text-amber-100/60">No contribution receipts yet. Issue one above.</div>
+      </div>
+    </section>
+
+    <!-- TAB 6: UBUNTU & AGBAJOWO PRINCIPLES -->
+    <section id="tab-principles" class="tab-panel hidden space-y-4">
+      <div class="glass-gold glow-gold rounded-2xl p-5 sm:p-6 space-y-4">
+        <h2 class="text-lg font-black text-amber-300 serif">UBUNTU · AGBAJOWO · FAMILY LEGACY PLAN</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="bg-amber-950/40 border border-amber-700/40 rounded-2xl p-4 space-y-2">
+            <div class="text-sm font-extrabold text-amber-300">Ubuntu</div>
+            <p class="text-amber-100/80 leading-relaxed">"I am because we are." Your $200 is not small when it joins another $200. Your knowledge is not yours alone. Your win is the family's win.</p>
+          </div>
+          <div class="bg-amber-950/40 border border-amber-700/40 rounded-2xl p-4 space-y-2">
+            <div class="text-sm font-extrabold text-emerald-300">Agbajowo</div>
+            <p class="text-amber-100/80 leading-relaxed">"The hand that lifts the community lifts itself." Collective uplift. No one climbs alone. No one is left behind.</p>
+          </div>
+          <div class="bg-amber-950/40 border border-amber-700/40 rounded-2xl p-4 space-y-2">
+            <div class="text-sm font-extrabold text-cyan-300">Family Legacy Plan</div>
+            <p class="text-amber-100/80 leading-relaxed">We choose one family need and we build that capability on purpose. 10 members × $200 = $2,000/month. Not charity. Not GoFundMe. A deliberate plan.</p>
+          </div>
+          <div class="bg-amber-950/40 border border-amber-700/40 rounded-2xl p-4 space-y-2">
+            <div class="text-sm font-extrabold text-rose-300">The Yurugu System</div>
+            <p class="text-amber-100/80 leading-relaxed">Taught us to be broke separately, struggle alone, be ashamed of our $200, compete with our own blood, and think success means leaving family behind. We reject that.</p>
+          </div>
+        </div>
+        <div class="bg-gradient-to-r from-amber-500/15 via-emerald-500/15 to-cyan-500/15 border border-amber-500/30 rounded-2xl p-4 text-center space-y-1">
+          <div class="text-sm font-black text-white serif">"This is how our ancestors built kingdoms. Not with GoFundMe. With collective hands, collective minds, collective money, collective purpose."</div>
+          <div class="text-[11px] text-amber-200/70">Every family needs to do this.</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="glass-gold border-t border-amber-700/40 mt-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-amber-200/60">
+      <div class="flex items-center gap-2">
+        <span class="font-black text-amber-400">J</span>
+        <span>JARVIS FAMILY LEGACY PLAN · Ubuntu · Agbajowo · Stop Being Broke Separately</span>
+      </div>
+      <div class="text-center sm:text-right">
+        Built by <strong class="text-white">Gesner Deslandes</strong> — Software Developer, Jarvis Global Technology Company
+        · <a href="https://deslandes1.github.io/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline">deslandes1.github.io</a>
+        · <a href="mailto:deslandes78@gmail.com" class="text-amber-300 hover:underline">deslandes78@gmail.com</a>
+        · <a href="https://wa.me/50947385663" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:underline">(509)-47385663</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ============================================================
+    // JARVIS FAMILY LEGACY PLAN — CLIENT LOGIC
+    // ============================================================
+    const $ = (id) => document.getElementById(id);
+    const LS = {
+      get: (k, fallback) => {
+        try { const v = JSON.parse(localStorage.getItem('jflp_' + k)); return v === null ? fallback : v; }
+        catch(e) { return fallback; }
+      },
+      set: (k, v) => localStorage.setItem('jflp_' + k, JSON.stringify(v))
+    };
+
+    const STAGES = [
+      { key:'PROTECTION', title:'# PROTECTION', sub:'Licensed Professional', desc:'First member becomes a licensed professional in protection. Brings knowledge back to protect the whole family.', icon:'🛡️' },
+      { key:'BUSINESS', title:'# BUSINESS', sub:'Next', desc:'The next builds the family business — ownership, operations, and revenue for the household.', icon:'🏪' },
+      { key:'HOMEOWNERSHIP', title:'# HOMEOWNERSHIP', sub:'Next', desc:'The next secures land and housing — a physical legacy for generations.', icon:'🏠' },
+      { key:'EDUCATION', title:'# EDUCATION', sub:'Next', desc:'The next invests in education — tuition, skills, and knowledge passed down.', icon:'🎓' },
+      { key:'INVESTING', title:'# INVESTING', sub:'Next', desc:'The next learns investing — growing family capital beyond monthly contributions.', icon:'📈' },
+      { key:'CREDIT', title:'# CREDIT', sub:'Next', desc:'The next builds family credit — access to capital for the next generation of goals.', icon:'💳' }
+    ];
+
+    let members = LS.get('members', []);
+    let receipts = LS.get('receipts', []);
+    let activeGoal = LS.get('activeGoal', '$1,800');
+    let unlockedStages = LS.get('unlocked', ['PROTECTION']);
+
+    // ---- Tabs ----
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('bg-amber-400', 'text-slate-950');
+          b.classList.add('text-amber-100/80');
+        });
+        btn.classList.add('bg-amber-400', 'text-slate-950');
+        btn.classList.remove('text-amber-100/80');
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+        $('tab-' + btn.dataset.tab).classList.remove('hidden');
+      });
+    });
+
+    // ---- Pool calculator ----
+    function updatePool() {
+      const per = Number($('pool-per-member').value) || 0;
+      const count = Number($('pool-members').value) || 0;
+      const goal = Number($('pool-goal').value) || 0;
+      const total = per * count;
+      $('pool-calc').textContent = '$' + total.toLocaleString();
+      $('pool-goal-display').textContent = '$' + goal.toLocaleString();
+      $('kpi-pool').textContent = '$' + total.toLocaleString();
+      $('kpi-members').textContent = count;
+      $('kpi-goal').textContent = '$' + goal.toLocaleString();
+
+      const months = total > 0 ? Math.ceil(goal / total) : 0;
+      $('pool-months').textContent = months <= 1 ? '1 month (covered!)' : months + ' months';
+
+      const pct = goal > 0 ? Math.min(100, Math.round((total / goal) * 100)) : 0;
+      $('pool-progress-pct').textContent = pct + '%';
+      $('pool-progress-bar').style.width = pct + '%';
+
+      LS.set('poolPer', per);
+      LS.set('poolCount', count);
+      LS.set('poolGoal', goal);
+    }
+    ['pool-per-member','pool-members','pool-goal'].forEach(id => {
+      $(id).addEventListener('input', updatePool);
+    });
+
+    // ---- Members ----
+    function renderMembers() {
+      const tb = $('members-table');
+      if (!members.length) {
+        tb.innerHTML = '';
+        $('members-empty').classList.remove('hidden');
+        return;
+      }
+      $('members-empty').classList.add('hidden');
+      tb.innerHTML = members.map((m, idx) => {
+        const st = STAGES.find(s => s.key === m.stage) || STAGES[0];
+        const isDone = unlockedStages.includes(m.stage);
+        return '<tr>' +
+          '<td class="px-3 py-2 font-bold text-white">' + m.name + '</td>' +
+          '<td class="px-3 py-2 mono text-amber-100/80">' + (m.phone || '—') + '</td>' +
+          '<td class="px-3 py-2 text-amber-300">' + st.icon + ' ' + st.title + '</td>' +
+          '<td class="px-3 py-2 ' + (isDone ? 'text-emerald-300' : 'text-amber-200/70') + ' font-bold">' + (isDone ? 'ACTIVE' : 'QUEUED') + '</td>' +
+          '<td class="px-3 py-2 mono text-right text-white">$200</td>' +
+          '<td class="px-3 py-2"><button type="button" class="advance-stage-btn px-2 py-1 rounded bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold" data-idx="' + idx + '">Mark Built</button></td>' +
+        '</tr>';
+      }).join('');
+
+      document.querySelectorAll('.advance-stage-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const m = members[Number(btn.dataset.idx)];
+          if (m && !unlockedStages.includes(m.stage)) {
+            unlockedStages.push(m.stage);
+            LS.set('unlocked', unlockedStages);
+            renderAll();
+          }
+        });
+      });
+    }
+
+    $('member-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      members.push({
+        name: $('mem-name').value.trim(),
+        phone: $('mem-phone').value.trim(),
+        stage: $('mem-stage').value
+      });
+      LS.set('members', members);
+      $('member-form').reset();
+      renderAll();
+    });
+
+    $('btn-load-demo-members').addEventListener('click', () => {
+      const names = ['Member 1 · Protection','Member 2 · Business','Member 3 · Homeownership','Member 4 · Education','Member 5 · Investing','Member 6 · Credit','Member 7 · Support','Member 8 · Support','Member 9 · Support','Member 10 · Support'];
+      const stages = ['PROTECTION','BUSINESS','HOMEOWNERSHIP','EDUCATION','INVESTING','CREDIT','PROTECTION','BUSINESS','EDUCATION','CREDIT'];
+      members = names.map((n, i) => ({ name: n, phone: '509-0000-00' + (i + 1), stage: stages[i] }));
+      LS.set('members', members);
+      LS.set('poolCount', members.length);
+      $('pool-members').value = members.length;
+      updatePool();
+      renderAll();
+    });
+
+    // ---- Pathway ----
+    function renderPathway() {
+      const grid = $('pathway-grid');
+      grid.innerHTML = STAGES.map(s => {
+        const done = unlockedStages.includes(s.key);
+        return '<div class="rounded-2xl p-4 border ' + (done ? 'border-emerald-500/50 bg-emerald-950/30' : 'border-amber-700/40 bg-amber-950/30') + ' space-y-2">' +
+          '<div class="flex items-center justify-between">' +
+            '<span class="text-2xl">' + s.icon + '</span>' +
+            '<span class="text-[10px] font-bold px-2 py-0.5 rounded ' + (done ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : 'bg-amber-500/15 text-amber-300 border border-amber-500/30') + '">' + (done ? 'BUILT' : 'NEXT') + '</span>' +
+          '</div>' +
+          '<div class="text-sm font-black text-white">' + s.title + '</div>' +
+          '<div class="text-[11px] font-bold text-amber-300">' + s.sub + '</div>' +
+          '<p class="text-[11px] text-amber-100/75 leading-relaxed">' + s.desc + '</p>' +
+        '</div>';
+      }).join('');
+    }
+
+    // ---- Receipts ----
+    let receiptCounter = receipts.length + 1;
+
+    function renderReceipts() {
+      const tb = $('receipts-table');
+      $('receipt-count-pill').textContent = receipts.length + ' receipt' + (receipts.length === 1 ? '' : 's');
+      if (!receipts.length) {
+        tb.innerHTML = '';
+        $('receipts-empty').classList.remove('hidden');
+        return;
+      }
+      $('receipts-empty').classList.add('hidden');
+      tb.innerHTML = receipts.slice().reverse().map(r =>
+        '<tr>' +
+          '<td class="px-3 py-2 mono text-amber-300 font-bold">' + r.no + '</td>' +
+          '<td class="px-3 py-2 text-white font-semibold">' + r.member + '</td>' +
+          '<td class="px-3 py-2 mono text-right text-emerald-300 font-bold">$' + Number(r.amount).toFixed(2) + '</td>' +
+          '<td class="px-3 py-2 mono text-amber-100/80">' + r.cycle + '</td>' +
+          '<td class="px-3 py-2 mono text-amber-100/70">' + new Date(r.ts).toLocaleDateString() + '</td>' +
+          '<td class="px-3 py-2"><button type="button" class="copy-receipt-btn px-2 py-1 rounded bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/30 text-[11px] font-bold" data-no="' + r.no + '">Copy Code</button></td>' +
+        '</tr>'
+      ).join('');
+
+      document.querySelectorAll('.copy-receipt-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const r = receipts.find(x => x.no === btn.dataset.no);
+          if (r) navigator.clipboard.writeText(JSON.stringify(r, null, 2));
+          btn.textContent = 'Copied!';
+          setTimeout(() => btn.textContent = 'Copy Code', 1500);
+        });
+      });
+    }
+
+    $('receipt-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const no = 'FLP-' + String(receiptCounter).padStart(3, '0');
+      receiptCounter++;
+      const r = {
+        no,
+        member: $('rec-member').value.trim(),
+        amount: Number($('rec-amount').value) || 200,
+        cycle: $('rec-month').value.trim() || new Date().toISOString().slice(0, 7),
+        ts: new Date().toISOString()
+      };
+      receipts.push(r);
+      LS.set('receipts', receipts);
+
+      // Show preview
+      $('receipt-preview').classList.remove('hidden');
+      $('prev-no').textContent = r.no;
+      $('prev-date').textContent = new Date(r.ts).toLocaleDateString();
+      $('prev-member').textContent = r.member;
+      $('prev-amount').textContent = '$' + r.amount.toFixed(2);
+      $('prev-cycle').textContent = r.cycle;
+      $('prev-sig-member').textContent = r.member;
+
+      $('receipt-form').reset();
+      renderReceipts();
+    });
+
+    // ---- KPI sync ----
+    function renderKPIs() {
+      const built = unlockedStages.length;
+      $('kpi-progress').textContent = built + ' / 6';
+      $('kpi-goal-label').textContent = built >= 6 ? 'All capabilities built' : 'Building legacy…';
+    }
+
+    function renderAll() {
+      renderMembers();
+      renderPathway();
+      renderReceipts();
+      renderKPIs();
+      updatePool();
+    }
+
+    // ---- Init ----
+    $('pool-per-member').value = LS.get('poolPer', 200);
+    $('pool-members').value = LS.get('poolCount', 10);
+    $('pool-goal').value = LS.get('poolGoal', 1800);
+    renderAll();
+  </script>
+</body>
+</html>
